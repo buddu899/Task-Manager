@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Mathan Kumar K">
+<title>Taskboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bub" aria-hidden="true"></div>
+<div class="wrap" id="app"></div>
+<footer class="cr">© 2026 <b>Mathan Kumar K</b>. All rights reserved.</footer>
+<dialog id="dlg">
+  <h2 id="dtitle" style="margin:0 0 4px">New task</h2>
+  <label>Pick a sticker</label><div class="emo" id="emo"></div>
+  <label for="f-title">Title</label><input id="f-title" maxlength="80">
+  <label for="f-desc">Description</label><textarea id="f-desc" rows="3" maxlength="300"></textarea>
+  <label for="f-due">Due date</label><input id="f-due" type="date">
+  <label for="f-status">Status</label>
+  <select id="f-status"><option value="todo">To do</option><option value="doing">In progress</option><option value="done">Done</option></select>
+  <div class="err" id="ferr"></div>
+  <div class="acts"><button class="btn ghost" id="dcancel">Cancel</button><button class="btn" id="dsave">Save task</button></div>
+</dialog>
+<script src="js/app.js"></script>
+</body>
+</html>
